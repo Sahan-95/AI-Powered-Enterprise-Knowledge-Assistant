@@ -1,0 +1,24 @@
+meta {
+  name: Chat WebSocket
+  type: ws
+  seq: 1
+}
+
+ws {
+  url: ws://localhost:8000/ws/chat
+  body: ws
+  auth: none
+}
+
+body:ws {
+  name: chat message
+  type: json
+  content: '''
+    {
+      "type": "chat",
+      "payload": {
+        "message": "The company name is Vertex Travel Technologies. The company operates in the Travel and Hospitality industry and has approximately 51–200 employees. Its business model is B2C, and it operates in Sri Lanka, Thailand, and Indonesia. The company's main products and services include online travel booking, hotel reservations, tour packages, airport transfer services, and travel management solutions. Its primary customers are individual travelers, families, business travelers, and travel agencies.The company has several key departments, including Operations, Customer Support, Sales, Marketing, Finance, Product Development, and Technology. The main challenges and goals are to improve customer support, automate booking-related processes, provide faster assistance to travelers, manage customer inquiries efficiently, and improve the overall travel booking experience. The AI assistant should primarily help with travel packages, hotel and booking information, cancellation and refund policies, payment procedures, travel guidelines, customer support procedures, and company policies."
+      }
+    }
+  '''
+}

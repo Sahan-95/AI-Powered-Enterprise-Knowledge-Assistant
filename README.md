@@ -1,4 +1,4 @@
-# Digital Twin API
+AI-Powered Enterprise Knowledge Assistant
 
 An AI-powered enterprise support assistant backend that combines **LLM-driven chat**, a **structured onboarding flow**, **RAG-based knowledge retrieval**, and **persistent conversation history** — all exposed through a synchronous HTTP endpoint and a streaming WebSocket.
 
